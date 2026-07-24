@@ -3,7 +3,7 @@ name: Translation Support.
 about: Suggest a Product to supp-translate (translate if new Translations or changed
   Translations appeared in already Translated Product).
 title: "[SUPP] /PRODUCT_NAME/"
-labels: supp-translation
+labels: "itype: supp-translation"
 assignees: Amirhan-Taipovjan-Greatest-I
 
 ---
