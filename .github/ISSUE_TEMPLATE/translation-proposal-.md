@@ -2,7 +2,7 @@
 name: Translation Proposal.
 about: Suggest a Product to translate.
 title: "[INIT] /PRODUCT_NAME/"
-labels: init-translation
+labels: "itype: init-translation"
 assignees: Amirhan-Taipovjan-Greatest-I
 
 ---
