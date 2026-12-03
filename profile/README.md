@@ -77,8 +77,8 @@ I don't have enough Skills to say I'm a Strong One in Programming, etc.
 I currently have these Projects (finished💯 or not⏳), "up to down" is "Mine-Mine to not_Mine-not_Mine":
 - 💯/⏳["Let's Phinary Go!"](https://github.com/Amirhan-Taipovjan-Greatest-I/lets-phinary-go),
 - 💯/⏳[My Personal Site](https://github.com/Amirhan-Taipovjan-Greatest-I/amirhan-taipovjan-greatest-i.github.io),
-- 💯[Tatar Search Language Resource Pack](https://github.com/Amirhan-Taipovjan-Greatest-I/minecraft-tatar-search-language),
-- ⏳[Resource Pack Localization Template](https://github.com/Amirhan-Taipovjan-Greatest-I/resource-pack-localization),
+- ⏳[Tatar Search Language Resource Pack](https://github.com/Amirhan-Taipovjan-Greatest-I/minecraft-tatar-search-language),
+- 💯[Resource Pack Localization Template](https://github.com/Amirhan-Taipovjan-Greatest-I/resource-pack-localization),
 - 💯/⏳[My Personal Repo](https://github.com/Amirhan-Taipovjan-Greatest-I/.github)
 - 💯[iFunny-Captions](https://github.com/Amirhan-Taipovjan-Greatest-I/iFunny-Captions) _(only a little Bit of Fixes btw)_.
 
