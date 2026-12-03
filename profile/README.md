@@ -68,6 +68,20 @@ Currently a Translator for Tatar Language on such ⏳💯official Projects as:
 - ⏳Driver Store Explorer Program,
 - ⏳OBS Studio Program.
 
+## GitHub Activities.
+### Intro.
+I like to do some Things, but usually it's rare.
+I don't have enough Skills to say I'm a Strong One in Programming, etc.
+
+### Projects.
+I currently have these Projects (finished💯 or not⏳), "up to down" is "Mine-Mine to not_Mine-not_Mine":
+- 💯/⏳["Let's Phinary Go!"](https://github.com/Amirhan-Taipovjan-Greatest-I/lets-phinary-go),
+- 💯/⏳[My Personal Site](https://github.com/Amirhan-Taipovjan-Greatest-I/amirhan-taipovjan-greatest-i.github.io),
+- 💯[Tatar Search Language Resource Pack](https://github.com/Amirhan-Taipovjan-Greatest-I/minecraft-tatar-search-language),
+- ⏳[Resource Pack Localization Template](https://github.com/Amirhan-Taipovjan-Greatest-I/resource-pack-localization),
+- 💯/⏳[My Personal Repo](https://github.com/Amirhan-Taipovjan-Greatest-I/.github)
+- 💯[iFunny-Captions](https://github.com/Amirhan-Taipovjan-Greatest-I/iFunny-Captions) _(only a little Bit of Fixes btw)_.
+
 <!-- Highkey Footnotes: -->
 [^1]: An Organized Board with Sorted Items by their current Workaround Status.
 [^2]: The First One means "I'm working on it..." (doesn't actually mean they can not be in the Backlog btw) and the Second One means "I finished it!".
